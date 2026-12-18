@@ -1,0 +1,13 @@
+.vscode
+
+pretrained*
+results*
+outputs
+checkpoints
+__pycache__
+
+*.pyc
+*.log
+*.ipynb
+*.bin
+/datasets/raw_dl3dv/

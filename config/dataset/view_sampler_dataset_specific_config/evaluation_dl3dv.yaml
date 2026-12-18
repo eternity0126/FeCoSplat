@@ -1,0 +1,5 @@
+# @package _global_
+
+dataset:
+  view_sampler:
+    index_path: assets/dl3dv_start_0_distance_40_ctx_8v_tgt_8v.json
